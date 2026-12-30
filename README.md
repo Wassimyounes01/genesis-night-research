@@ -2,13 +2,32 @@
 
 # Genesis Night Research
 
-Run one small, timezone-aware research pass during a defined night window, prevent dispatch when the caller reports a pause or active gaming, and leave a bounded report for later human or independent validation.
+Give an existing research assistant **one small overnight assignment** during hours you choose. A morning report lists possible sources for a person to verify.
 
 **Time-window gating.** **One worker pass at a time.** **Unverified evidence stays unpromoted.**
 
 [Problem and fit](#problem-and-fit) · [Workflow](#workflow) · [Quickstart](#quickstart) · [API](#api) · [Limits](#limits-and-boundaries) · [Verification](#verification) · [Related projects](#related-projects)
 
 [![Node >=20](https://img.shields.io/badge/node-%3E=20-339933.svg)](https://nodejs.org/) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## Is this a verified finding or a lead to follow up?
+
+The demo simulates 10 p.m. in New York, inside a 9 p.m. to 8 a.m. window. A local stand-in returns one sample link. The result says `candidate-awaiting-source-validation`, so a reader knows the claim still needs checking.
+
+- **Prepare a reading list** — Ask your worker to find a few sources on one question. Check the links and claims in the morning before citing them.
+- **Protect quiet hours** — Pass in a pause or gaming signal from your app. That prevents a new assignment from starting while the machine is in use.
+
+> [!TIP]
+> Run `node examples/demo.cjs` at any hour. The [offline demo](examples/demo.cjs) supplies the time and response, so it needs no live research service.
+
+Your app schedules the run, supplies the worker and reports whether the machine is available. Run it again only when you want another pass.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
+Run one small, timezone-aware research pass during a defined night window, prevent dispatch when the caller reports a pause or active gaming, and leave a bounded report for later human or independent validation.
+
+</details>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/flow-compact.svg">
