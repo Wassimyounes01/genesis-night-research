@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-night-research)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-night-research.zip)
+
 ![Night Research](docs/cover-v2.svg)
 
 # Genesis Night Research
@@ -62,8 +67,7 @@ The worker is deliberately injected. It receives `{ passId, question, maxSources
 The repository has no runtime dependencies. Node 20 or newer is required.
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-night-research.git
-cd genesis-night-research
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -125,9 +129,8 @@ The tests exercise daylight-saving-aware window calculation, closed gates, malfo
 
 ## Related projects
 
-- [genesis-repo-atlas](https://github.com/Wassimyounes01/genesis-repo-atlas) records bounded repository metadata and provenance checks.
-- [genesis-review-gate](https://github.com/Wassimyounes01/genesis-review-gate) turns an injected review adapter into a strict acceptance receipt.
-- [genesis-suite](https://github.com/Wassimyounes01/genesis-suite) groups the public Genesis components.
+- **genesis-repo-atlas** records bounded repository metadata and provenance checks.
+- **genesis-review-gate** turns an injected review adapter into a strict acceptance receipt.
+- **genesis-suite** groups the public Genesis components.
 
 See [examples/demo.cjs](examples/demo.cjs), [index.cjs](index.cjs), and [test/night-research.test.cjs](test/night-research.test.cjs) for the runnable demonstration and executable contract.
-
